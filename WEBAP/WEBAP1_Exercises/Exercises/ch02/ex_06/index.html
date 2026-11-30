@@ -10,19 +10,19 @@
         {
             $("#welcome").click(function()
             {
-                $("#output").html("<h2>Welcome</h2><p>Welcome to our website!</p>");
+                $("#output").load("content.html #welcome");
             });
             $("#news").click(function()
             {
-                $("#output").html("<h2>News</h2><p>Check out our latest news!</p>");
+                $("#output").load("content.html #news");
             });
             $("#about").click(function()
             {
-                $("#output").html("<h2>About</h2><p>Learn more about us!</p>");
+                $("#output").load("content.html #about");
             });
             $("#question").click(function()
             {
-                $("#output").html("<h2>Question</h2><p>Have a question? Contact us!</p>");
+                $("#output").load("content.html #question");
             });
         });
     </script>
