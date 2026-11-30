@@ -1,1 +1,2 @@
 TODO: Why can't the LPEM website be loaded?
+That's the core issue: .load() is not a way to embed an external website. The two local pages (lighthouse.html, trillium.html) work because they're on your site. The school's URL is on theirs
