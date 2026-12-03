@@ -13,7 +13,7 @@
                 event.preventDefault();
                 let letter = $(this).text().toLowerCase();
                 
-                $("#dictionary").load("entries.html");
+                $("#dictionary").load("entries.html #" + letter);
             });
            
         });
